@@ -3,6 +3,8 @@
 Full Russian localization for **SlimeESP & Tweaks** (Slime Rancher SRML mod).
 
 ### Installation / Установка
-1. Download `SlimeESP_Russian_RU.zip` from this repository.
-2. Extract `SlimeESP.dll` into `Slime Rancher\SRML\Mods\`.
-3. Launch the game and press **F2** to open the Russian menu.
+1. First, download the SRML (Slime Rancher Mod Loader) mod installer.
+2. Then install the SRML mod installer.
+3. Download `SlimeESP_Russian_RU.zip` from this repository.
+4. Extract `SlimeESP.dll` into `Slime Rancher\SRML\Mods\`.
+5. Launch the game and press **F2** to open the Russian menu.
